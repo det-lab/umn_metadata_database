@@ -1,0 +1,24 @@
+1. Info on NaI detectors used in run 68
+https://villano-lab.github.io/R76Analysis/cdms/k100/run_summary/run_68/run_68_nai.html
+
+2. Mention of high trigger or low tigger values for NaI detectors but not for run 68 and 76
+https://villano-lab.github.io/R76Analysis/cdms/k100/run_diary/20161115.html
+https://villano-lab.github.io/R76Analysis/cdms/k100/run_diary/20170512.html
+
+3. NaI theshold mentions in run 76
+https://villano-lab.github.io/R76Analysis/cdms/k100/run_diary/20220528.html - 950-1745Kev
+
+Date	Low – high	Source text
+2022-05-28	1300–2100 (≈950–1745 keV)	Set NaI detectors 10, 11, 12 to trigger
+2022-06-17	-t16000 -T20000	Muon coincidence test, bottom row #21–23, "threshold just below saturation" (setthresh.exe)
+2022-07-01	-t10760 -T15760 = 7600–11200 keV	n-capture gammas (setregisters)
+2022-10-19	7–11 MeV	Window set
+2022-10-23 and 10-25	7.0–11.0 MeV	Window set again
+2022-11-11	4.73–5.93 MeV	Window set
+2022-11-14	4.73–5.13 MeV	Window set
+2022-12-06	4.73–5.13 MeV	Window set again
+
+4. No mention of trigger window set in Run 68
+
+5. NaI_trigger_values.csv has extracted tigger values based on the assumption we made (check assumptions in Metadata_Database_Documentation.md), add it to the database and also recheck and make any fixes needed
+ for ex- trigger low and hig values are set as 1300,2100 but the values are 950-1745 keV

@@ -1,0 +1,1 @@
+- For series 07date_time is how series is structured for both 76 and 68 runs, that is how we extract timestamp and put together the database.

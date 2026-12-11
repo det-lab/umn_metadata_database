@@ -1,0 +1,5 @@
+
+# Needed only to rebuild metadata_db.sql and to run the scripts in "tables creation".
+# Loading metadata_db.sql into Postgres needs none of these.
+pandas
+openpyxl

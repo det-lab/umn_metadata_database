@@ -1,0 +1,7 @@
+1. PuBe for run 76, is it inside paraffin drum? paraffin drum is metioned as a containment vessel and used to control neutron output?
+more info on paraffin drum - https://villano-lab.github.io/R76Analysis/cdms/k100/pube/storage.html
+PuBe - https://villano-lab.github.io/R76Analysis/cdms/k100/pube.html
+
+2. Do we use nC/s or n/s for activity measurement unit
+
+3. for date do we use ISO? since we don't have time when the activity was recorded

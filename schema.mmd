@@ -1,0 +1,54 @@
+erDiagram
+    SOURCE_CONFIG ||--o{ METADATA : explains_primary_source
+    SOURCE_CONFIG }o..o{ METADATA : explains_secondary_source
+    SHIELD_CONFIG ||--o{ METADATA : explains_shield
+    TRIGGER_CONFIG ||--o{ METADATA : explains_trigger
+    RUN_CONTEXT ||--o{ METADATA : has_context
+
+    SOURCE_CONFIG {
+        int source_config_id PK
+        text source
+        numeric x
+        numeric y
+        text description
+        jsonb configuration
+    }
+
+    SHIELD_CONFIG {
+        int shield_config_id PK
+        jsonb configuration
+        text description
+    }
+
+    TRIGGER_CONFIG {
+        int trigger_config_id PK
+        jsonb configuration
+        text description
+        jsonb wiring_scheme
+    }
+
+    RUN_CONTEXT {
+        int run_number PK
+        text run_summary
+        text[] image_links
+    }
+
+    METADATA {
+        text series PK
+        int run_number FK
+        int primary_source_config_id FK
+        int[] secondary_source_config_id "array of source_config ids, checked by trigger"
+        int shield_config_id FK
+        int trigger_config_id FK
+        int duration_min
+        int number_of_files
+        text trigger
+        text bias "text, e.g. +50 or -197.3"
+        text notes
+        timestamp timestamp
+        int num_physics_triggers
+        int num_random_triggers
+        int num_unknown_triggers
+        text run_diary
+        text setup
+    }
